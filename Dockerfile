@@ -1,4 +1,4 @@
-FROM php:8.5-apache-trixie
+FROM php:8.6-apache-trixie
 
 RUN apt update && \
     apt upgrade -y && \
